@@ -6,10 +6,18 @@ public:
             return;
         }
         if(open<n){
-            helper(n, open + 1, close, s + "(", ans);
+            s.push_back('(');
+
+            helper(n, open+1, close, s, ans);
+
+            s.pop_back();
         }
         if(close<open){
-             helper(n, open, close+1, s + ")", ans);
+             s.push_back(')');
+
+                helper(n, open, close+1, s, ans);
+
+            s.pop_back();
         }
     }
     vector<string> generateParenthesis(int n) {
