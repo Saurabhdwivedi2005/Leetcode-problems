@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0925-long-pressed-name](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0925-long-pressed-name) |
 | [2410-maximum-matching-of-players-with-trainers](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/2410-maximum-matching-of-players-with-trainers) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -130,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3499-maximize-active-section-with-trade-i](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
