@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0202-happy-number) |
+| [0231-power-of-two](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0231-power-of-two) |
 | [0319-bulb-switcher](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -272,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0206-reverse-linked-list) |
+| [0231-power-of-two](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0231-power-of-two) |
 | [1922-count-good-numbers](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/1922-count-good-numbers) |
 ## Memoization
 |  |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0231-power-of-two](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0389-find-the-difference) |
 ## Number Theory
 |  |
