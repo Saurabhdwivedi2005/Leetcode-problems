@@ -206,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0162-find-peak-element](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0704-binary-search) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -405,4 +406,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Saurabhdwivedi2005/Leetcode-problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
